@@ -104,6 +104,7 @@ public class EmployeeDaoImp implements EmployeeDao{
 		Comparator<Employee> c = (obj1,obj2)->{
 								return obj1.getName().compareTo(obj2.getName());
 								};
+		list.sort(c);
 		
 		return list;
 	}
